@@ -95,11 +95,11 @@
           "id": "rafi.monitor"
         },
         {
-          "id": "snsabit.notifications"
-        },
-        {
           "id": "rafi.power",
           "showPercentage": false
+        },
+        {
+          "id": "snsabit.bar"
         }
       ],
       "tray": [
@@ -134,15 +134,6 @@
   "plugins": [
     {
       "id": "io.github.shrobin13.global-window-tree"
-    },
-    {
-      "id": "snsabit.notifications"
     }
-  ],
-  "disabledPlugins": [
-    "omarchy.notifications"
-  ],
-  "cloneSourceRestores": [
-    "snsabit.notifications"
   ]
 }
