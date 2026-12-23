@@ -1,9 +1,4 @@
 {
-  "version": 1,
-  "idle": {
-    "screensaver": 600,
-    "lock": 720
-  },
   "bar": {
     "background": "none",
     "layout": {
@@ -44,10 +39,10 @@
           "id": "omarchy.workspaces"
         },
         {
-          "id": "rafi.system-monitor",
           "accentPreset": "orange",
           "density": "compact",
           "groupProcesses": true,
+          "id": "rafi.system-monitor",
           "popupPosition": "anchored",
           "processCount": 5,
           "processSort": "cpu",
@@ -63,9 +58,9 @@
       ],
       "right": [
         {
+          "hidden": [],
           "id": "omarchy.tray",
-          "pinned": [],
-          "hidden": []
+          "pinned": []
         },
         {
           "id": "rafi.warp"
@@ -99,7 +94,7 @@
           "showPercentage": false
         },
         {
-          "id": "snsabit.bar"
+          "id": "snsabit.notifications"
         }
       ],
       "tray": [
@@ -118,7 +113,6 @@
     "position": "top"
   },
   "dock": {
-    "position": "bottom",
     "background": "auto",
     "pinned": [
       "folio",
@@ -129,11 +123,17 @@
       "omawrite",
       "cliamp",
       "Game Vibes"
-    ]
+    ],
+    "position": "bottom"
+  },
+  "idle": {
+    "lock": 720,
+    "screensaver": 600
   },
   "plugins": [
     {
       "id": "io.github.shrobin13.global-window-tree"
     }
-  ]
+  ],
+  "version": 1
 }
