@@ -1,0 +1,2 @@
+.config/omarchy/shell.json
+.config/omarchy/plugins/snsabit.notifications/

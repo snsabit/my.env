@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "idle": {
+    "screensaver": 600,
+    "lock": 720
+  },
+  "bar": {
+    "background": "none",
+    "layout": {
+      "center": [],
+      "centerBegin": [
+        {
+          "id": "omarchy.clock"
+        },
+        {
+          "id": "omarchy.indicators",
+          "items": [
+            "PasswordlessSudo",
+            "PasswordlessLogin",
+            "ScreenRecording",
+            "RemoteSession",
+            "Reminder",
+            "NightLight",
+            "StayAwake"
+          ]
+        }
+      ],
+      "centerEnd": [
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "id": "rafi.update-center"
+        },
+        {
+          "id": "omarchy.spacer"
+        }
+      ],
+      "left": [
+        {
+          "id": "omarchy.menu"
+        },
+        {
+          "id": "omarchy.workspaces"
+        },
+        {
+          "id": "rafi.system-monitor",
+          "accentPreset": "orange",
+          "density": "compact",
+          "groupProcesses": true,
+          "popupPosition": "anchored",
+          "processCount": 5,
+          "processSort": "cpu",
+          "refreshIntervalSec": 5,
+          "showCores": true,
+          "showCpu": true,
+          "showGpu": true,
+          "showNetUp": false,
+          "showNetwork": true,
+          "showProcesses": true,
+          "showThermals": true
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray",
+          "pinned": [],
+          "hidden": []
+        },
+        {
+          "id": "rafi.warp"
+        },
+        {
+          "id": "omarchy.camera"
+        },
+        {
+          "id": "rafi.keyboard-layout"
+        },
+        {
+          "id": "omarchy.agents"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.mv7plus"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "rafi.monitor"
+        },
+        {
+          "id": "snsabit.notifications"
+        },
+        {
+          "id": "rafi.power",
+          "showPercentage": false
+        }
+      ],
+      "tray": [
+        {
+          "id": "superwhisper.panel"
+        },
+        {
+          "id": "io.github.rafi-sama.audio-priority"
+        },
+        {
+          "id": "io.github.twiking.omacontrol",
+          "showActiveSwitchCount": false
+        }
+      ]
+    },
+    "position": "top"
+  },
+  "dock": {
+    "position": "bottom",
+    "background": "auto",
+    "pinned": [
+      "folio",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omarchy-agent",
+      "omacalc",
+      "omawrite",
+      "cliamp",
+      "Game Vibes"
+    ]
+  },
+  "plugins": [
+    {
+      "id": "io.github.shrobin13.global-window-tree"
+    },
+    {
+      "id": "snsabit.notifications"
+    }
+  ],
+  "disabledPlugins": [
+    "omarchy.notifications"
+  ],
+  "cloneSourceRestores": [
+    "snsabit.notifications"
+  ]
+}
